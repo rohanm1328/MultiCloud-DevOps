@@ -1,0 +1,164 @@
+1. Install Git
+Step 1: Check available Git versions
+winget show --id Git.Git --versions
+
+Install Git
+command  :--  winget install --id Git.Git
+
+What is Git?
+Git is a distributed version control system used to track changes in source code.
+
+Why do we use Git?
+- Track code changes.
+- Maintain different versions of a project.
+- Collaborate with other developers.
+- Create branches for new features.
+- Revert changes when something goes wrong.
+
+Important Git commands:
+git --version
+git init
+git clone <repository-url>
+git status
+git add .
+git commit -m "Initial commit"
+git push
+git pull
+git branch
+git checkout
+
+
+Verify installation:
+git --version
+
+Example:
+If multiple developers work on the same Angular or Node.js project, Git helps them manage their code changes without manually sharing files.
+------------------------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------------------------
+Install Python 3.15
+Step 1: Check available Python versions
+winget show --id Python.Python.3.15 --versions
+
+Step 2: Install Python 3.15
+winget install --id Python.Python.3.15
+
+
+What is Python?
+Python is a high-level, general-purpose programming language used in:
+- Automation and scripting.
+- DevOps.
+- Artificial Intelligence and Machine Learning.
+- Backend development.
+- Cloud automation.
+- Data analysis.
+Why do we need Python in DevOps?
+
+Python is useful for automating repetitive tasks, writing deployment scripts, managing infrastructure, and interacting with cloud services.
+
+Verify installation:
+python --version
+pip --version
+
+
+What is pip?
+pip is Python's package manager. It is used to install and manage Python libraries.
+
+Example:
+pip install requests
+This installs the Python Requests library, which helps applications communicate with APIs.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Install Microsoft Azure CLI
+Command:
+winget install --id Microsoft.AzureCLI
+
+What is Azure CLI?
+Azure CLI is a command-line tool provided by Microsoft to create, manage, and monitor Azure cloud resources.
+Instead of performing every operation through the Azure Portal, developers can manage resources using terminal commands.
+
+Why do we use Azure CLI?
+- Create Virtual Machines.
+- Manage storage accounts.
+- Deploy applications.
+- Manage resource groups.
+- Configure cloud infrastructure.
+- Automate Azure operations.
+Verify installation:
+az version
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Install Amazon AWS CLI
+Command:
+winget install --id Amazon.AWSCLI
+
+What is AWS CLI?
+AWS CLI (Amazon Web Services Command Line Interface) is a command-line tool used to interact with AWS services.
+It allows developers to manage AWS resources directly from the terminal.
+
+Why do we use AWS CLI?
+- Manage EC2 instances.
+- Upload and download files from S3.
+- Manage IAM users and policies.
+- Configure cloud infrastructure.
+- Automate AWS operations.
+- Deploy applications.
+Verify installation:
+aws --version
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Install Google Cloud SDK (Google Cloud CLI)
+Step 1: Check available versions
+winget show --id Google.CloudSDK --versions
+
+
+Step 2: Install Google Cloud SDK
+winget install --id Google.CloudSDK
+
+
+What is Google Cloud SDK?
+Google Cloud SDK is a collection of tools used to interact with Google Cloud Platform (GCP).
+
+Its main command-line tool is gcloud.
+
+Why do we use Google Cloud CLI?
+- Manage Compute Engine virtual machines.
+- Manage Google Cloud Storage.
+- Deploy applications.
+- Manage Kubernetes clusters.
+- Configure cloud infrastructure.
+- Automate cloud operations.
+Verify installation:
+gcloud --version
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+What is Winget?
+You are using winget to install most of these applications.
+
+Definition:
+Winget is the Windows Package Manager. It is a command-line tool provided by Microsoft that helps users install, update, search, and manage software on Windows.
+
+Important Winget commands:
+Command	Purpose
+winget --version	Check Winget version
+winget search Git	Search for software
+winget show --id Git.Git	Display package information
+winget show --id Git.Git --versions	Display available versions
+winget install --id Git.Git	Install Git
+winget upgrade	Check available upgrades
+winget upgrade --all	Upgrade supported installed packages
+winget list	List installed applications
+winget uninstall --id Git.Git	Uninstall Git
+Understanding the command:
+winget install --id Git.Git
+
+
+- winget: Windows Package Manager.
+- install: Installation operation.
+- --id: Specifies the unique package identifier.
+- Git.Git: Unique identifier for Git.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

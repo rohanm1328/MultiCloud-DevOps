@@ -1,0 +1,98 @@
+1. IaaS – Infrastructure as a Service
+Definition: IaaS provides virtualized computing resources over the internet, such as servers, storage, networking, and virtual machines.
+In IaaS, the cloud provider manages the physical infrastructure, but you manage the operating system, applications, and data.
+
+Examples:
+- AWS EC2
+- Azure Virtual Machines
+- Google Compute Engine
+trootech.com
+
+What does the provider manage?
+- Physical servers
+- Networking
+- Storage
+- Virtualization
+What do you manage?
+- Operating system
+- Runtime
+- Applications
+- Data
+- Security configurations
+Real-world example:
+
+Suppose you want to deploy your Node.js application.
+1. Create an EC2 virtual machine in AWS.
+2. Install Ubuntu.
+3. Install Node.js.
+4. Configure your application.
+5. Deploy your application.
+Here, AWS provides the infrastructure, and you manage the software.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+2. PaaS – Platform as a Service
+Definition: PaaS provides a complete platform for developers to build, test, and deploy applications without managing the underlying infrastructure.
+The cloud provider manages the servers, operating system, runtime, and infrastructure.
+You mainly focus on your application and data.
+
+Examples:
+- Azure App Service
+- Google App Engine
+- Heroku
+- AWS Elastic Beanstalk
+incentro.com
+
+
+What does the provider manage?
+- Physical servers
+- Networking
+- Storage
+- Operating system
+- Runtime
+- Platform
+What do you manage?
+- Application code
+- Application data
+- Application configuration
+Real-world example:
+
+Suppose you have developed an Angular and Node.js application.
+
+Instead of creating a virtual machine and manually installing Node.js, you can deploy your backend using Azure App Service.
+
+Azure manages the infrastructure, and you focus on writing and deploying code.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+3. SaaS – Software as a Service
+Definition: SaaS provides ready-to-use software applications over the internet. Users don't need to install or manage the underlying infrastructure.
+The service provider manages almost everything.
+
+Examples:
+- Gmail
+- Google Drive
+- Microsoft 365
+- Salesforce
+- Dropbox
+gammateksolutions.com
+
+
+What does the provider manage?
+- Servers
+- Networking
+- Storage
+- Operating system
+- Runtime
+- Applications
+- Software maintenance
+What do you manage?
+- Your data
+- User settings
+- Access and configuration
+Real-world example:
+
+When you use Gmail:
+1. Open Gmail in your browser.
+2. Log in to your account.
+3. Send and receive emails.
+You don't need to install or maintain email servers. Google manages the software and infrastructure.
